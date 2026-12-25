@@ -99,6 +99,13 @@
       "when": 1782682500000,
       "tag": "0013_project_showcase_waitlist",
       "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1798173867979,
+      "tag": "0014_auth_fields",
+      "breakpoints": true
     }
   ]
 }
